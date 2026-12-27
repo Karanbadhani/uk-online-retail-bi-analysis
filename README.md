@@ -1,6 +1,5 @@
 # uk-online-retail-bi-analysis
 Sales and returns analysis of a UK online retailer using Python
-# UK Online Retail: Sales and Returns Analysis
 
 ## Project Overview
 This project focuses on analysing sales and cancellations data from a UK-based online retailer using Business Intelligence techniques.
